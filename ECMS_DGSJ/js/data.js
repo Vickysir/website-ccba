@@ -669,6 +669,15 @@ const shdtData = [
 
 const newsData = [
   {
+    time: '2026-11-22',
+    title: '爱尔兰科克华人商会举行第五届理事会就职典礼',
+    href: './news/detail.html?news-13',
+    imgPwd: './ECMS_DGSJ/images/news/news-13-01.jpg',
+    img_src: './ECMS_DGSJ/images/news/news-13-01.jpg',
+    desc: '2026年11月2日，爱尔兰科克华人商会在科克 Fota Island Resort 举行第五届理事会就职典礼。中国驻爱尔兰大使馆代表、爱尔兰地方政府及工商界、教育界人士，以及来自爱尔兰和欧洲其他国家的侨团代表与商会会员共同见证了新一届理事会履新。',
+    id: 'news-13',
+  },
+  {
     time: '2026-07-21',
     title: '凝侨心 聚侨力 谋发展——爱尔兰科克华人商会代表出席第十一届世界华侨华人社团联谊大会',
     href: '',
