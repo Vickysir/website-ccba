@@ -83,6 +83,14 @@
   font-size: 14px;
 }
 
+.introduction-video {
+  display: block;
+  width: 100%;
+  max-width: 960px;
+  height: auto;
+  margin: 0 auto clamp(32px, 5vw, 64px);
+}
+
 .introduction-story {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
