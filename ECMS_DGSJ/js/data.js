@@ -81,6 +81,25 @@ const partnerData = [
 
 const restaurantEnterprisesData = [
   {
+    id: 49,
+    title: 'Wabisabi',
+    url: './uploads/restaurants/wabisabi.jpg',
+    imagePosition: 'center 12%',
+  },
+  {
+    id: 50,
+    title: 'Chatime',
+    url: './uploads/restaurants/chatime.jpg',
+    imagePosition: 'center top',
+  },
+  {
+    id: 51,
+    title: 'Dragon Palace',
+    url: './uploads/restaurants/dragon-palace.jpg',
+    imagePosition: 'center 25%',
+    fitWidth: true,
+  },
+  {
     id: 1,
     title: 'Park View Chinese Restaurant',
     url: './uploads/allimg/230611/1-20230611-001.jpg',
@@ -100,27 +119,6 @@ const restaurantEnterprisesData = [
     url: './uploads/allimg/230611/1-20230611-003.jpg',
     link: 'https://www.tripadvisor.ie/Restaurant_Review-g315859-d14514292-Reviews-KinKao_Asian_Hawkers_Street_Food-Ballincollig_Cork_County_Cork.html',
     content: '+353214315550',
-  },
-  {
-    id: 4,
-    title: 'The Great Wall Chinese Restaurant',
-    url: './uploads/allimg/230611/1-20230611-004.jpg',
-    link:'https://www.tripadvisor.ie/Restaurant_Review-g315859-d3571819-Reviews-The_Great_Wall-Ballincollig_Cork_County_Cork.html',
-    content: '+353214315550',
-  },
-  {
-    id: 5,
-    title: 'Wilton Willow Chinese Restaurant',
-    url: './uploads/allimg/230611/1-20230611-005.jpg',
-    link: 'https://www.tripadvisor.ie/Restaurant_Review-g186600-d3648893-Reviews-Wilton_Willow_Chinese_Restaurant-Cork_County_Cork.html',
-    content: '+353872605330',
-  },
-  {
-    id: 6,
-    title: '926 Printing',
-    url: './uploads/enterprises/926-printing.jpg',
-    link: 'https://926printing.com/',
-    content: '+353872605330',
   },
 ];
 
