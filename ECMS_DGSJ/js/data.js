@@ -118,7 +118,7 @@ const restaurantEnterprisesData = [
   {
     id: 6,
     title: '926 Printing',
-    url: './uploads/allimg/230611/1-20230611-006.jpg',
+    url: './uploads/enterprises/926-printing.jpg',
     link: 'https://926printing.com/',
     content: '+353872605330',
   },

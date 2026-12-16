@@ -1,0 +1,147 @@
+/* Shared by the restaurant directory and its paginated enterprise view. */
+.inside-banner img {
+  width: 100%;
+  height: clamp(120px, 12vw, 210px);
+  object-fit: cover;
+  object-position: center;
+}
+
+.product-list, #news-subnav, .padtbb .pages {
+  font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+  --accent: #ac2826;
+}
+
+#news-subnav .menu {
+  background: white;
+}
+
+#news-subnav .menu ul {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+#news-subnav .menu li {
+  padding: 0;
+  border: 0;
+  border-bottom: 3px solid transparent;
+}
+
+#news-subnav .menu li a {
+  padding: 17px 4px 14px;
+  color: #55565a;
+  font-weight: 500;
+}
+
+#news-subnav .menu li:is(.current, :hover) {
+  border-bottom-color: var(--accent);
+}
+
+#news-subnav .menu li:is(.current, :hover) a {
+  color: var(--accent);
+}
+
+.product-list.commonweb {
+  padding-block: clamp(22px, 4vw, 52px);
+}
+
+#productlist {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(12px, 2vw, 26px);
+  margin: 0;
+  padding: 0;
+  --photo-height: auto;
+}
+
+/* Legacy clearfix pseudo-elements would take up grid cells. */
+#productlist::before, #productlist::after {
+  display: none;
+}
+
+@media (min-width: 700px) {
+  #productlist { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1024px) {
+  #productlist { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+#productlist li {
+  float: none;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+#productlist li a {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #e8e5e1;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgb(48 36 22 / 5%);
+  cursor: default;
+  transform: none;
+  transition: box-shadow 180ms ease;
+}
+
+#productlist li:hover a {
+  box-shadow: 0 6px 20px rgb(48 36 22 / 11%);
+}
+
+#productlist .pro-img {
+  flex: none;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  background-color: #f5f3f0;
+}
+
+#productlist .pro-text {
+  display: grid;
+  align-items: center;
+  flex: 1;
+  padding: clamp(12px, 1.4vw, 18px) 10px;
+  border: 0;
+  color: #242629;
+  font-size: clamp(14px, 1.35vw, 17px);
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: -0.015em;
+  white-space: normal;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+.padtbb .pages {
+  padding: 0;
+  border: 0;
+}
+
+.padtbb .pages ul li {
+  padding: 0;
+  margin: 0 4px;
+  border-radius: 9px;
+  border-color: #e3dfda;
+  line-height: 38px;
+  width: 38px;
+  font-weight: 500;
+}
+
+.padtbb .pages ul li a {
+  color: #444;
+}
+
+.padtbb .pages ul li:is(.thisclass, :hover) {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: white;
+}
+
+.padtbb .pages ul li:hover a {
+  color: white;
+}
