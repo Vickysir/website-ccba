@@ -12,12 +12,18 @@ class Card extends HTMLElement {
     content.querySelector('a').title = this.getAttribute(`${prefix}title`);
     // content.querySelector('img').src = this.getAttribute(`${prefix}src`);
     // content.querySelector('img').alt = this.getAttribute(`${prefix}title`);
-    content.querySelector('.pro-img').style.height = '150px';
-    // content.querySelector('.pro-img').style.width = '275px';
-    content.querySelector('.pro-img').style.backgroundImage = `url('${url}')`;
-    content.querySelector('.pro-img').style.backgroundSize = 'cover';
-    content.querySelector('.pro-img').style.backgroundPosition =
-      'center center';
+    const photo = content.querySelector('.pro-img');
+    if (this.dataset.credit) photo.title = this.dataset.credit;
+    photo.style.height = 'var(--photo-height, 150px)';
+    photo.style.backgroundImage = `url('${url}')`;
+    photo.style.backgroundPosition = this.dataset.position || 'center';
+    photo.style.backgroundSize = 'cover';
+    if (this.hasAttribute('data-fit-width')) {
+      // Keep wide signs visible even on narrow phone screens.
+      photo.style.backgroundSize = '100% auto';
+      photo.style.backgroundRepeat = 'no-repeat';
+      photo.style.backgroundColor = '#19191b';
+    }
     content.querySelector('.pro-text').textContent = this.getAttribute(
       `${prefix}title`
     );
@@ -45,6 +51,9 @@ function renderItem(data, step) {
     // 禁用跳转
     liNode.setAttribute('data-href', 'javascript:;');
     liNode.setAttribute('data-src', img.url);
+    if (img.photoCredit) liNode.dataset.credit = img.photoCredit;
+    if (img.imagePosition) liNode.dataset.position = img.imagePosition;
+    if (img.fitWidth) liNode.setAttribute('data-fit-width', '');
     parentNode.appendChild(liNode);
   });
 }

@@ -13,10 +13,6 @@ $(function () {
   backtop.on('click', function () { $("html,body").stop(false, true).animate({ "scrollTop": 0 }, 500); return false; });
 
   $(".pro-datial-tab table").wrap("<div class='product-table'></div>");
-  $(".inxnews-list li").eq(0).addClass("fadeInLeft");
-  $(".inxnews-list li").eq(1).addClass("fadeInLeft");
-  $(".inxnews-list li").eq(2).addClass("fadeInRight");
-  $(".inxnews-list li").eq(3).addClass("fadeInRight");
   $(".indxArrivals li").eq(0).addClass("fadeInRight");
   $(".indxArrivals li").eq(1).addClass("fadeInUp");
   $(".indxArrivals li").eq(2).addClass("fadeInLeft");
@@ -76,8 +72,6 @@ $(function () {
     var proSwiper = new Swiper(".soproduct-min", { slidesPerView: 4, simulateTouch: false, speed: 1200, spaceBetween: 30, nextButton: '.relat-product-wrapper .relat-next', prevButton: '.relat-product-wrapper .relat-prev', breakpoints: { 414: { spaceBetween: 10, slidesPerView: 2 } } });
     var CareerSwiper = new Swiper(".wrapper-min", { slidesPerView: 3, simulateTouch: false, speed: 1200, spaceBetween: 30, nextButton: '.Career-wrapper .relat-next', prevButton: '.Career-wrapper .relat-prev', breakpoints: { 414: { slidesPerView: 1 } } });
     var historyswiper = new Swiper('.historyulitem', { slidesPerView: 4, nextButton: '.hisswiper-right', prevButton: '.hisswiper-left', paginationClickable: true, spaceBetween: 0, slidesPerGroup: 1, breakpoints: { 991: { slidesPerView: 3, }, 414: { spaceBetween: 0, slidesPerView: 1 } } });
-    var inxnewswiper = new Swiper('.inxnews-list', { slidesPerView: 4, spaceBetween: 30, nextButton: '.indxNews-wraper .index-next', prevButton: '.indxNews-wraper .index-prev', paginationClickable: true, breakpoints: { 768: { slidesPerView: 3, spaceBetween: 20 }, 414: { spaceBetween: 10, slidesPerView: 1 } } });
-    var arrSwiper = new Swiper(".arrivalsp-min", { slidesPerView: 3, simulateTouch: false, speed: 1200, spaceBetween: 30, nextButton: '.arrivals-wrapper .index-next', prevButton: '.arrivals-wrapper .index-prev', breakpoints: { 768: { spaceBetween: 20 }, 414: { slidesPerView: 1 } } });
     var inxsolutSwiper = new Swiper(".inxSolut-min", { slidesPerView: 4, simulateTouch: false, speed: 1200, spaceBetween: 30, pagination: '.inxSolut-wrapper .ipages', nextButton: '.inxSolut-wrapper .index-next', prevButton: '.inxSolut-wrapper .index-prev', breakpoints: { 768: { slidesPerView: 3, spaceBetween: 20, }, 414: { slidesPerView: 1 } } });
     var inxpartSwiper = new Swiper(".partner-wrapper", { slidesPerView: 3, simulateTouch: false, speed: 1200, spaceBetween: 25, nextButton: '.inxpart-list .index-next', prevButton: '.inxpart-list .index-prev', breakpoints: { 768: { slidesPerView: 2, spaceBetween: 20, }, 414: { spaceBetween: 10, slidesPerView: 2 } } });
     var prodatSwiper = new Swiper('.minimg-wrapper', { effect: 'slide', loop: true, autoplay: 4000, speed: 1200, pagination: '.minimg-wrapper .ipages', paginationClickable: true, nextButton: '.prodatile-next', prevButton: '.prodatile-prev', preventClicks: false, autoplayDisableOnInteraction: false, grabCursor: false, parallax: true });

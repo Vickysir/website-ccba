@@ -37,21 +37,23 @@ const restaurantEnterprisesData = [
   {
     id: 6,
     title: '926 Printing',
-    url: '../uploads/allimg/230611/1-20230611-006.jpg',
+    url: '../uploads/enterprises/926-printing.jpg',
     link: 'https://926printing.com/',
     content: '+353872605330',
   },
   {
     id: 7,
     title: 'Pattaya One Chinese and Asian Street Food',
-    url: '../uploads/allimg/230611/1-20230611-007.jpg',
+    url: '../uploads/enterprises/pattaya-one.jpg',
     link: 'https://pattayaone.ie/en-IE',
     content: '+353861075343',
   },
   {
     id: 8,
     title: 'Lao Dao Jian Bing',
-    url: '../uploads/allimg/230611/1-20230611-008.jpg',
+    url: '../uploads/enterprises/lao-dao-jian-bing.jpg',
+    imagePosition: 'center 55%',
+    photoCredit: 'Jianbing being prepared © Charles Haynes · https://commons.wikimedia.org/wiki/File:Jianbing_being_prepared.jpg · CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/',
     link: 'https://www.laodao.ie/',
     content: '+353214317116',
   },
@@ -129,7 +131,7 @@ const restaurantEnterprisesData = [
   {
     id: 19,
     title: 'Phone Campus Limited',
-    url: '../uploads/allimg/230611/1-20230611-019.jpg',
+    url: '../uploads/enterprises/phone-campus.jpg',
     link: '',
     content: '+353214254968',
   },
@@ -185,7 +187,7 @@ const restaurantEnterprisesData = [
   {
     id: 27,
     title: 'Grand Link Ltd',
-    url: '../uploads/allimg/230611/1-20230611-027.jpg',
+    url: '../uploads/enterprises/grand-link.jpg',
     link: '',
     content: '+353214254968',
   },
@@ -206,7 +208,7 @@ const restaurantEnterprisesData = [
   {
     id: 30,
     title: 'kura Japanese Cuisine',
-    url: '../uploads/allimg/230611/1-20230611-030.jpg',
+    url: '../uploads/enterprises/kura.jpg',
     link: '',
     content: '+353214254968',
   },
@@ -262,7 +264,7 @@ const restaurantEnterprisesData = [
   {
     id: 38,
     title: 'Noodlee',
-    url: '../uploads/allimg/230611/1-20230611-038.jpg',
+    url: '../uploads/enterprises/noodlee.jpg',
     link: '',
     content: '+353214254968',
   },
@@ -336,7 +338,25 @@ const restaurantEnterprisesData = [
     link: '',
     content: '+353214254968',
   },
-
+  {
+    id: 49,
+    title: 'Wabisabi',
+    url: '../uploads/restaurants/wabisabi.jpg',
+    imagePosition: 'center 12%',
+  },
+  {
+    id: 50,
+    title: 'Chatime',
+    url: '../uploads/restaurants/chatime.jpg',
+    imagePosition: 'center top',
+  },
+  {
+    id: 51,
+    title: 'Dragon Palace',
+    url: '../uploads/restaurants/dragon-palace.jpg',
+    imagePosition: 'center 25%',
+    fitWidth: true,
+  },
 ];
 
 const hotelEnterprisesData = [
