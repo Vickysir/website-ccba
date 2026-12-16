@@ -1,5 +1,24 @@
 const restaurantEnterprisesData = [
   {
+    id: 49,
+    title: 'Wabisabi',
+    url: '../uploads/restaurants/wabisabi.jpg',
+    imagePosition: 'center 12%',
+  },
+  {
+    id: 50,
+    title: 'Chatime',
+    url: '../uploads/restaurants/chatime.jpg',
+    imagePosition: 'center top',
+  },
+  {
+    id: 51,
+    title: 'Dragon Palace',
+    url: '../uploads/restaurants/dragon-palace.jpg',
+    imagePosition: 'center 25%',
+    fitWidth: true,
+  },
+  {
     id: 1,
     title: 'Park View Chinese Restaurant',
     url: '../uploads/allimg/230611/1-20230611-001.jpg',
@@ -337,25 +356,6 @@ const restaurantEnterprisesData = [
     url: '../uploads/allimg/230611/1-20230611-048.jpg',
     link: '',
     content: '+353214254968',
-  },
-  {
-    id: 49,
-    title: 'Wabisabi',
-    url: '../uploads/restaurants/wabisabi.jpg',
-    imagePosition: 'center 12%',
-  },
-  {
-    id: 50,
-    title: 'Chatime',
-    url: '../uploads/restaurants/chatime.jpg',
-    imagePosition: 'center top',
-  },
-  {
-    id: 51,
-    title: 'Dragon Palace',
-    url: '../uploads/restaurants/dragon-palace.jpg',
-    imagePosition: 'center 25%',
-    fitWidth: true,
   },
 ];
 

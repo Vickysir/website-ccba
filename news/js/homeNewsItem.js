@@ -44,7 +44,13 @@ function renderEnterprisesItem(data) {
   const template = document.getElementById('home-enterprises-item');
   data.slice(0, 6).forEach(item => {
     const card = template.content.cloneNode(true);
-    card.querySelector('img').src = item.url;
+    const photo = card.querySelector('img');
+    photo.src = item.url;
+    photo.style.objectPosition = item.imagePosition || 'center';
+    if (item.fitWidth) {
+      photo.style.objectFit = 'contain';
+      photo.style.backgroundColor = '#19191b';
+    }
     card.querySelector('h3').textContent = item.title;
     list.appendChild(card);
   });
