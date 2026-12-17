@@ -81,16 +81,16 @@ const partnerData = [
 
 const restaurantEnterprisesData = [
   {
-    id: 49,
-    title: 'Wabisabi',
-    url: './uploads/restaurants/wabisabi.jpg',
-    imagePosition: 'center 12%',
-  },
-  {
     id: 50,
     title: 'Chatime',
     url: './uploads/restaurants/chatime.jpg',
     imagePosition: 'center top',
+  },
+  {
+    id: 49,
+    title: 'Wabisabi',
+    url: './uploads/restaurants/wabisabi.jpg',
+    imagePosition: 'center 12%',
   },
   {
     id: 51,
@@ -98,6 +98,12 @@ const restaurantEnterprisesData = [
     url: './uploads/restaurants/dragon-palace.jpg',
     imagePosition: 'center 25%',
     fitWidth: true,
+  },
+  {
+    id: 52,
+    title: 'Butter Bubble',
+    url: './uploads/restaurants/butter-bubble.webp',
+    imagePosition: 'center top',
   },
   {
     id: 1,
@@ -112,13 +118,6 @@ const restaurantEnterprisesData = [
     url: './uploads/allimg/230611/1-20230611-002.jpg',
     link: 'https://www.tripadvisor.ie/Restaurant_Review-g186612-d4495577-Reviews-Mayflower_Chinese_Restaurant-Killarney_County_Kerry.html',
     content: '+353214274172',
-  },
-  {
-    id: 3,
-    title: 'KinKao Asian Hawkers Street Food',
-    url: './uploads/allimg/230611/1-20230611-003.jpg',
-    link: 'https://www.tripadvisor.ie/Restaurant_Review-g315859-d14514292-Reviews-KinKao_Asian_Hawkers_Street_Food-Ballincollig_Cork_County_Cork.html',
-    content: '+353214315550',
   },
 ];
 
